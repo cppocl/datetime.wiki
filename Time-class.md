@@ -1,13 +1,15 @@
 # Types
-`typedef uint32_t size_type;
+```
+typedef uint32_t size_type;
 typedef int32_t diff_type;
 typedef uint16_t millisecond_type;
 typedef uint8_t second_type;
 typedef uint8_t minute_type;
-typedef uint8_t hour_type;`
+typedef uint8_t hour_type;
+```
 
 # Constants
-`
+```
 MILLISECONDS_PER_SECOND = 1000
 SECONDS_PER_MINUTE = 60
 MINUTES_PER_HOUR = 60
@@ -25,4 +27,4 @@ SECONDS_PER_HOUR = SECONDS_PER_MINUTE * MINUTES_PER_HOUR
 SECONDS_PER_DAY = SECONDS_PER_HOUR * HOURS_PER_DAY
 
 MINUTES_PER_DAY = MINUTES_PER_HOUR * HOURS_PER_DAY
-`
+```
