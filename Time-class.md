@@ -60,3 +60,16 @@ Time operator ++(int); // Postfix - add a millisecond.
 Time operator --(); // Prefix - subtract a millisecond.
 Time operator --(int); // Postfix - subtract a millisecond.
 ```
+
+# Static member functions
+```c++
+static void SplitMilliseconds(size_type& hours,
+                              size_type& minutes,
+                              size_type& seconds,
+                              size_type& milliseconds);
+
+static size_type ToMilliseconds(size_type hours,
+                                size_type minutes,
+                                size_type seconds,
+                                size_type milliseconds);
+```
