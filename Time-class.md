@@ -1,5 +1,5 @@
 # Types
-```c_cpp
+```clike
 typedef uint32_t size_type;
 typedef int32_t diff_type;
 typedef uint16_t millisecond_type;
