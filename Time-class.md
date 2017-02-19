@@ -95,4 +95,16 @@ void AddMilliseconds(size_type milliseconds) throw();
 
 // Add milliseconds up to 23:59:59:999 and return any overflow.
 void AddMilliseconds(size_type milliseconds, size_type& overflow) throw();
+
+// Subtract milliseconds to 0:0:0:0.
+void SubtractMilliseconds(size_type milliseconds) throw();
+
+// Subtract milliseconds to 0:0:0:0 and return any underflow.
+void SubtractMilliseconds(size_type milliseconds, size_type& underflow) throw();
+
+// Get the time as a 32-bit value for conveniently serializing the time.
+uint32_t GetTime() const throw();
+
+// Set the time from a 32-bit value for conveniently serializing the time.
+void SetTime(uint32_t time) throw();
 ```
