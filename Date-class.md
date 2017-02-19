@@ -60,9 +60,40 @@ static month_type const MAX_MONTH = DECEMBER;
 ```
 
 # Constructors
+```c++
+Date() throw(); // Default to 1st January 1970
+
+Date(day_type day,
+     month_type month,
+     year_type year) throw();
+
+Date(Date const& date) throw();
+```
 
 # Operators
+```c++
+Date& operator =(Date const& date) throw();
+bool operator <(Date const& other) const throw();
+bool operator <=(Date const& other) const throw();
+bool operator >(Date const& other) const throw();
+bool operator >=(Date const& other) const throw();
+bool operator ==(Date const& other) const throw();
+bool operator !=(Date const& other) const throw();
+Date& operator +=(size_type days_to_add) throw(); // Add milliseconds.
+Date& operator -=(size_type days_to_subtract) throw(); // Subtract milliseconds.
+Date operator +(size_type days) throw(); // Add milliseconds.
+Date operator -(size_type days) const throw(); // Subtract milliseconds.
+diff_type operator -(Date const& other) const throw(); // Get difference between two dates.
+Date operator++() throw(); // Prefix add milliseconds.
+Date operator++(int) throw(); // Postfix add milliseconds.
+Date operator--() throw(); // Prefix subtract milliseconds.
+Date operator--(int) throw(); // Postfix subtract milliseconds.
+```
 
 # Static member functions
+```c++
+```
 
 # Member functions
+```c++
+```
