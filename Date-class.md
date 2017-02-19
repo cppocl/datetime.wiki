@@ -103,6 +103,9 @@ static day_type GetDaysInMonth(month_type month) throw();
 // Get days in the month, adjusting for the leap year and month.
 static day_type GetDaysInMonth(month_type month, year_type year) throw();
 
+/// Get number of days in the months from start to end month, adjusting for the leap year.
+static size_type GetDaysInMonths(month_type start_month, month_type end_month, year_type year) throw();
+
 static month_type GetNextMonth(month_type month) throw();
 static void SetToNextMonth(month_type& month, year_type& year) throw();
 static month_type GetPreviousMonth(month_type month) throw();
@@ -121,9 +124,6 @@ static size_type GetDaysInYear(year_type year) throw();
 
 // Get number of days in the years from start to end year, adjusting for the leap year.
 static size_type GetDaysInYears(year_type start_year, year_type end_year) throw();
-
-/// Get number of days in the months from start to end month, adjusting for the leap year.
-static size_type GetDaysInMonths(month_type start_month, month_type end_month, year_type year) throw();
 ```
 
 # Member functions
