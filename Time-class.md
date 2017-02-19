@@ -28,3 +28,15 @@ SECONDS_PER_DAY = SECONDS_PER_HOUR * HOURS_PER_DAY
 
 MINUTES_PER_DAY = MINUTES_PER_HOUR * HOURS_PER_DAY
 ```
+
+# Constructors
+```
+Time(); // default to 0:0:0:0
+
+Time(hour_type hours,                // 0..23
+     minute_type minutes,            // 0..59
+     second_type seconds,            // 0..59
+     millisecond_type milliseconds); // 0..999
+
+Time(Time const& time); // Copy time from source time.
+```
