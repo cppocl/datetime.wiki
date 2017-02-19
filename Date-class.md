@@ -92,6 +92,38 @@ Date operator--(int) throw(); // Postfix subtract milliseconds.
 
 # Static member functions
 ```c++
+static uint32_t GetDate(day_type day, month_type month, year_type year) throw();
+static void SetDate(uint32_t date, day_type& day, month_type& month, year_type& year) throw();
+static bool IsLeapYear(year_type year) throw();
+static bool IsLeapMonth(month_type month, year_type year) throw();
+
+// Get days in the month, ignoring leap year.
+static day_type GetDaysInMonth(month_type month) throw();
+
+// Get days in the month, adjusting for the leap year and month.
+static day_type GetDaysInMonth(month_type month, year_type year) throw();
+
+static month_type GetNextMonth(month_type month) throw();
+static void SetToNextMonth(month_type& month, year_type& year) throw();
+static month_type GetPreviousMonth(month_type month) throw();
+static void SetToPreviousMonth(month_type& month, year_type& year) throw();
+static void SetToStartOfYear(day_type& day, month_type& month); // Set to 1st January.
+static void SetToEndOfYear(day_type& day, month_type& month); // Set to 31st December.
+static day_type GetDaysToEndOfMonth(day_type day, month_type month) throw();
+
+// Get number of days to end of the month, adjusting for leap year.
+static day_type GetDaysToEndOfMonth(day_type day,
+                                    month_type month,
+                                    year_type year) throw();
+
+// Get number of days in the year, adjusting for the leap year.
+static size_type GetDaysInYear(year_type year) throw();
+
+// Get number of days in the years from start to end year, adjusting for the leap year.
+static size_type GetDaysInYears(year_type start_year, year_type end_year) throw();
+
+/// Get number of days in the months from start to end month, adjusting for the leap year.
+static size_type GetDaysInMonths(month_type start_month, month_type end_month, year_type year) throw();
 ```
 
 # Member functions
