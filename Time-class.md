@@ -1,5 +1,5 @@
 # Types
-```
+```c_cpp
 typedef uint32_t size_type;
 typedef int32_t diff_type;
 typedef uint16_t millisecond_type;
@@ -9,7 +9,7 @@ typedef uint8_t hour_type;
 ```
 
 # Constants
-```
+```c_cpp
 MILLISECONDS_PER_SECOND = 1000
 SECONDS_PER_MINUTE = 60
 MINUTES_PER_HOUR = 60
@@ -30,7 +30,7 @@ MINUTES_PER_DAY = MINUTES_PER_HOUR * HOURS_PER_DAY
 ```
 
 # Constructors
-```
+```c_cpp
 Time(); // default to 0:0:0:0
 
 Time(hour_type hours,                // 0..23
@@ -42,7 +42,7 @@ Time(Time const& time); // Copy time from source time.
 ```
 
 # Operators
-```
+```c_cpp
 Time& operator =(Time const& time);
 bool operator <(Time const& other) const;
 bool operator <=(Time const& other) const;
