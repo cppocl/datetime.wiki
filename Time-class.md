@@ -40,3 +40,23 @@ Time(hour_type hours,                // 0..23
 
 Time(Time const& time); // Copy time from source time.
 ```
+
+# Operators
+```
+Time& operator =(Time const& time);
+bool operator <(Time const& other) const;
+bool operator <=(Time const& other) const;
+bool operator >(Time const& other) const;
+bool operator >=(Time const& other) const;
+bool operator ==(Time const& other) const;
+bool operator !=(Time const& other) const;
+Time& operator +=(uint32_t milliseconds);
+Time& operator -=(uint32_t milliseconds);
+Time operator +(size_type milliseconds) const;
+Time operator -(size_type milliseconds) const;
+diff_type operator -(Time const& other) const;
+Time operator ++();
+Time operator ++(int);
+Time operator --();
+Time operator --(int);
+```
