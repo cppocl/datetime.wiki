@@ -121,5 +121,8 @@ bool IsGreater(Time const& other) const throw();
 bool IsGreaterEqual(Time const& other) const throw();
 bool IsEqual(Time const& other) const throw();
 bool IsNotEqual(Time const& other) const throw();
+
+// Return -1 when this time is less than other time, 0 when equal or
+// 1 when this time is greater than other time.
 int Compare(Time const& other) const throw();
 ```
