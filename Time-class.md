@@ -89,6 +89,10 @@ void SetEnd() throw();   // Reset to 23:59:59:999
 size_type GetAsMilliseconds() const throw(); // Convert time to milliseconds.
 void SetFromMilliseconds(size_type milliseconds) throw(); // Convert milliseconds to time.
 size_type GetDifferenceInMilliseconds(Time const& other) const throw();
-void AddMilliseconds(size_type milliseconds) throw(); // Add milliseconds up to 23:59:59:999.
-void AddMilliseconds(size_type milliseconds, size_type& overflow) throw(); // Add milliseconds up to 23:59:59:999 and return any overflow.
+
+// Add milliseconds up to 23:59:59:999.
+void AddMilliseconds(size_type milliseconds) throw();
+
+// Add milliseconds up to 23:59:59:999 and return any overflow.
+void AddMilliseconds(size_type milliseconds, size_type& overflow) throw();
 ```
