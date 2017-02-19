@@ -107,4 +107,19 @@ uint32_t GetTime() const throw();
 
 // Set the time from a 32-bit value for conveniently serializing the time.
 void SetTime(uint32_t time) throw();
+
+void SetTime(Time const& time) throw();
+
+void SetTime(hour_type hours,
+             minute_type minutes,
+             second_type seconds,
+             millisecond_type milliseconds) throw();
+
+bool IsLess(Time const& other) const throw();
+bool IsLessEqual(Time const& other) const throw();
+bool IsGreater(Time const& other) const throw();
+bool IsGreaterEqual(Time const& other) const throw();
+bool IsEqual(Time const& other) const throw();
+bool IsNotEqual(Time const& other) const throw();
+int Compare(Time const& other) const throw();
 ```
