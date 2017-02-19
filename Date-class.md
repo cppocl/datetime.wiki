@@ -124,6 +124,98 @@ static size_type GetDaysInYear(year_type year) throw();
 
 // Get number of days in the years from start to end year, adjusting for the leap year.
 static size_type GetDaysInYears(year_type start_year, year_type end_year) throw();
+
+// Get days from 1st of January to current day and month for the year,
+// adjusting for the leap year and month.
+static size_type GetDaysFromStartOfYear(day_type day,
+                                        month_type month,
+                                        year_type year) throw();
+
+// Get number of days to end of year from current date, adjusting for leap year.
+static size_type GetDaysToEndOfYear(day_type day, month_type month, year_type year) throw();
+
+// If the next day is less than the provided day, then it will be 1,
+// as it has wrapped past end of month, ignoring leap year.
+static day_type GetNextDay(day_type day, month_type month) throw();
+
+// If the next day is less than the provided day, then it will be 1,
+// as it has wrapped past end of month, adjusting for the leap year and month.
+static day_type GetNextDay(day_type day, month_type month, year_type year) throw();
+
+// If the previous day is more than the provided day,
+// then it will be maximum day for the previous month,
+// as it has wrapped past start of month, ignoring leap year.
+static day_type GetPreviousDay(day_type day, month_type month) throw();
+
+// If the previous day is more than the provided day,
+// then it will be maximum day for the previous month,
+// as it has wrapped past start of month, adjusting for the leap year and month.
+static day_type GetPreviousDay(day_type day, month_type month, year_type year) throw();
+
+// Calculates the number of days for next whole years,
+// and days to end of the current year.
+// If the user doesn't want to include the current year,
+// then start from the 1st of January of the following year.
+// Note that year will be updated to be the year past the counted days.
+// The days returned will be the number of days up to the 1st of January,
+// where there were not enough days remaining to complete a full year.
+static size_type AddDaysForYears(size_type days,
+                                 day_type &day,
+                                 month_type& month,
+                                 year_type& year) throw();
+
+// Calculates the number of days for next whole months,
+// and days to end of the current month.
+// If the user doesn't want to include the current month,
+// then start from the 1st of the following month.
+// Note that month will be updated to be the month past the counted days.
+// The days returned will be the number of days up to the 1st of the last month,
+// where there were not enough days remaining to complete a full month.
+static size_type AddDaysForMonths(size_type days,
+                                  day_type& day,
+                                  month_type &month,
+                                  year_type& year) throw();
+
+// Calculates the number of days for previous whole years,
+// and days to start of the current year.
+// If the user doesn't want to include the current year,
+// then start from the 1st of January of the current year.
+// Note that year will be updated to be the year before the counted days.
+// The days returned will be the number of days up to the 1st of January,
+// where there were not enough days remaining to complete a full year.
+static size_type SubtractDaysForYears(size_type days,
+                                      day_type& day,
+                                      month_type& month,
+                                      year_type& year) throw();
+
+// Calculates the number of days for previous whole months,
+// and days to start of the current month.
+// If the user doesn't want to include the current month,
+// then start from the 1st of the current month.
+// Note that month will be updated to be the month past the counted days.
+// The days returned will be the number of days up to the 1st of the last month,
+// where there were not enough days remaining to complete a full month.
+static size_type SubtractDaysForMonths(size_type days,
+                                       day_type& day,
+                                       month_type& month,
+                                       year_type& year) throw();
+
+// Get number of days between two dates for the same year.
+// First date must be less or equal to second date.
+static size_type GetDaysDifference(day_type first_day,
+                                   month_type first_month,
+                                   day_type second_day,
+                                   month_type second_month,
+                                   year_type year) throw();
+
+// Get number of days between two dates.
+// First date must be less or equal to second date.
+static size_type GetDaysDifference(day_type first_day,
+                                   month_type first_month,
+                                   year_type first_year,
+                                   day_type second_day,
+                                   month_type second_month,
+                                   year_type second_year) throw();
 ```
 
 # Member functions
