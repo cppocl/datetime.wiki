@@ -9,7 +9,7 @@ typedef uint8_t hour_type;
 ```
 
 # Constants
-```c_cpp
+```c++
 MILLISECONDS_PER_SECOND = 1000
 SECONDS_PER_MINUTE = 60
 MINUTES_PER_HOUR = 60
@@ -30,7 +30,7 @@ MINUTES_PER_DAY = MINUTES_PER_HOUR * HOURS_PER_DAY
 ```
 
 # Constructors
-```c_cpp
+```c++
 Time(); // default to 0:0:0:0
 
 Time(hour_type hours,                // 0..23
@@ -42,7 +42,7 @@ Time(Time const& time); // Copy time from source time.
 ```
 
 # Operators
-```c_cpp
+```c++
 Time& operator =(Time const& time);
 bool operator <(Time const& other) const;
 bool operator <=(Time const& other) const;
