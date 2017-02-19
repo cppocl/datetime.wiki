@@ -220,4 +220,33 @@ static size_type GetDaysDifference(day_type first_day,
 
 # Member functions
 ```c++
+day_type GetDay() const throw();
+void SetDay(day_type day) throw();
+month_type GetMonth() const throw();
+void SetMonth(month_type month) throw();
+year_type GetYear() const throw();
+void SetYear(year_type year) throw();
+bool IsLeapYear() const throw();
+year_type GetNextLeapYear() const throw();
+day_type GetDaysInMonth() const throw();
+size_type GetDaysToEndOfMonth() const throw();
+size_type GetDaysFromStartOfYear() const throw();
+size_type GetDaysToEndOfYear() const throw();
+size_type GetDaysInYear() const throw();
+size_type GetDifferenceInDays(Date const& other) throw();
+void SetStartOfYear() throw();
+void SetStartOfYear(size_type& days_to_start) throw();
+void SetEndtOfYear() throw();
+void SetEndtOfYear(size_type& days_to_end) throw();
+uint32_t GetDate() const throw(); // Get date as 32-bit value.
+void SetDate(uint32_t date) throw(); // Set date from 32-bit value.
+void SetDate(Date const& date) throw();
+void SetDate(day_type day, month_type month, year_type year) throw();
+void IncrementDay() throw();
+void DecrementDay() throw();
+void IncrementMonth() throw();
+void DecrementMonth() throw();
+void AddDays(size_type days);
+void SubtractDays(size_type days);
+int Compare(Date const& date) const throw();
 ```
