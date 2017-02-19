@@ -1,12 +1,10 @@
 # Types
-`
-    typedef uint32_t size_type;
-    typedef int32_t diff_type;
-    typedef uint16_t millisecond_type;
-    typedef uint8_t second_type;
-    typedef uint8_t minute_type;
-    typedef uint8_t hour_type;
-`
+`typedef uint32_t size_type;`
+`typedef int32_t diff_type;`
+`typedef uint16_t millisecond_type;`
+`typedef uint8_t second_type;`
+`typedef uint8_t minute_type;`
+`typedef uint8_t hour_type;`
 
 # Constants
 `
