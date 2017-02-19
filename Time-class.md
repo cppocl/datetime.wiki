@@ -73,3 +73,22 @@ static size_type ToMilliseconds(size_type hours,
                                 size_type seconds,
                                 size_type milliseconds) throw();
 ```
+
+#Member functions
+```c++
+millisecond_type GetMilliseconds() const throw();
+void SetMilliseconds(millisecond_type milliseconds) throw();
+second_type GetSeconds() const throw();
+void SetSeconds(second_type seconds) throw();
+minute_type GetMinutes() const throw();
+void SetMinutes(minute_type minutes) throw();
+hour_type GetHours() const throw();
+void SetHours(hour_type hours) throw();
+void SetStart() throw(); // Reset to 0:0:0:0
+void SetEnd() throw();   // Reset to 23:59:59:999
+size_type GetAsMilliseconds() const throw(); // Convert time to milliseconds.
+void SetFromMilliseconds(size_type milliseconds) throw(); // Convert milliseconds to time.
+size_type GetDifferenceInMilliseconds(Time const& other) const throw();
+void AddMilliseconds(size_type milliseconds) throw(); // Add milliseconds up to 23:59:59:999.
+void AddMilliseconds(size_type milliseconds, size_type& overflow) throw(); // Add milliseconds up to 23:59:59:999 and return any overflow.
+```
