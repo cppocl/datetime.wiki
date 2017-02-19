@@ -55,8 +55,8 @@ Time& operator -=(uint32_t milliseconds);
 Time operator +(size_type milliseconds) const;
 Time operator -(size_type milliseconds) const;
 diff_type operator -(Time const& other) const;
-Time operator ++();
-Time operator ++(int);
-Time operator --();
-Time operator --(int);
+Time operator ++(); // Prefix - add a millisecond.
+Time operator ++(int); // Postfix - add a millisecond.
+Time operator --(); // Prefix - subtract a millisecond.
+Time operator --(int); // Postfix - subtract a millisecond.
 ```
