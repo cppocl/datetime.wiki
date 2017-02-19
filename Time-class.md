@@ -31,34 +31,34 @@ MINUTES_PER_DAY = MINUTES_PER_HOUR * HOURS_PER_DAY
 
 # Constructors
 ```c++
-Time(); // default to 0:0:0:0
+Time() throw(); // default to 0:0:0:0
 
 Time(hour_type hours,                // 0..23
      minute_type minutes,            // 0..59
      second_type seconds,            // 0..59
-     millisecond_type milliseconds); // 0..999
+     millisecond_type milliseconds) throw(); // 0..999
 
-Time(Time const& time); // Copy time from source time.
+Time(Time const& time) throw(); // Copy time from source time.
 ```
 
 # Operators
 ```c++
-Time& operator =(Time const& time);
-bool operator <(Time const& other) const;
-bool operator <=(Time const& other) const;
-bool operator >(Time const& other) const;
-bool operator >=(Time const& other) const;
-bool operator ==(Time const& other) const;
-bool operator !=(Time const& other) const;
-Time& operator +=(uint32_t milliseconds);
-Time& operator -=(uint32_t milliseconds);
-Time operator +(size_type milliseconds) const;
-Time operator -(size_type milliseconds) const;
-diff_type operator -(Time const& other) const;
-Time operator ++(); // Prefix - add a millisecond.
-Time operator ++(int); // Postfix - add a millisecond.
-Time operator --(); // Prefix - subtract a millisecond.
-Time operator --(int); // Postfix - subtract a millisecond.
+Time& operator =(Time const& time) throw();
+bool operator <(Time const& other) const throw();
+bool operator <=(Time const& other) const throw();
+bool operator >(Time const& other) const throw();
+bool operator >=(Time const& other) const throw();
+bool operator ==(Time const& other) const throw();
+bool operator !=(Time const& other) const throw();
+Time& operator +=(uint32_t milliseconds) throw();
+Time& operator -=(uint32_t milliseconds) throw();
+Time operator +(size_type milliseconds) const throw();
+Time operator -(size_type milliseconds) const throw();
+diff_type operator -(Time const& other) const throw();
+Time operator ++() throw(); // Prefix - add a millisecond.
+Time operator ++(int) throw(); // Postfix - add a millisecond.
+Time operator --() throw(); // Prefix - subtract a millisecond.
+Time operator --(int) throw(); // Postfix - subtract a millisecond.
 ```
 
 # Static member functions
@@ -66,10 +66,10 @@ Time operator --(int); // Postfix - subtract a millisecond.
 static void SplitMilliseconds(size_type& hours,
                               size_type& minutes,
                               size_type& seconds,
-                              size_type& milliseconds);
+                              size_type& milliseconds) throw();
 
 static size_type ToMilliseconds(size_type hours,
                                 size_type minutes,
                                 size_type seconds,
-                                size_type milliseconds);
+                                size_type milliseconds) throw();
 ```
