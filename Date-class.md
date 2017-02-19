@@ -58,3 +58,11 @@ static month_type const DECEMBER = 12U;
 static month_type const MIN_MONTH = JANUARY;
 static month_type const MAX_MONTH = DECEMBER;
 ```
+
+# Constructors
+
+# Operators
+
+# Static member functions
+
+# Member functions
